@@ -3,6 +3,26 @@
 All notable changes to GrowthLab Theme 01. The version is in `style.css` and goes up with every update that is pushed:
 patch (1.0.x) for fixes, minor (1.x.0) for new features or changes editors can see.
 
+## 1.4.0 - 2026-11-19
+
+### Added
+- Video background for every hero style. Page - Options, Hero Properties: "Use Video Background" switches between
+  Image and Video (Image by default). In Video mode, "Background Video" (MP4 or WebM) plays muted and in a loop under
+  the gradient overlay instead of the background images and the side portrait, whose fields are hidden; "Background
+  Video Poster" shows while it loads. Visitors who ask their system to reduce motion get the video paused on the
+  poster. Without a video file the hero keeps its images.
+- "Carousel Autoplay" switch, off by default, in Logos Carousel, Posts Carousel, Selling Points, Trust Cards, Office Locations (in its Carousel view) and the footer locations carousel (Site Options, Locations Section). Every carousel moves
+  every 6 seconds, pauses on hover and keyboard focus, and doesn't play for visitors who prefer reduced motion.
+  Child themes can change the interval with the `theme_carousel_autoplay_interval` filter.
+- Helpers `print_background_video()`, `get_carousel_autoplay_attr()` and `get_carousel_autoplay_interval()` (see
+  `CHILD-THEMES.md`).
+
+### Check after updating
+- Nothing changes until an editor turns on a hero video or a carousel autoplay.
+- Child themes that override a hero template part, a carousel block template or `footer.php` don't get the new
+  options until they copy the changes (the video and poster variables in the heroes, the autoplay attribute on the
+  carousel element).
+
 ## 1.3.2 - 2026-10-29
 
 ### Fixed
