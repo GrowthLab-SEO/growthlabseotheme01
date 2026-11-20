@@ -56,7 +56,7 @@ if (get_field('toggle_block')):
 
                     <?php if (!empty($items)): ?>
                         <div class="trust-cards__carousel">
-                            <div class="splide">
+                            <div class="splide"<?= get_carousel_autoplay_attr($carousel_autoplay ?? false) ?>>
                                 <div class="splide__track">
                                     <ol class="trust-cards__list splide__list">
 

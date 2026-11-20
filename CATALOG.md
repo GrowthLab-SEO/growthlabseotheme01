@@ -133,6 +133,7 @@ Root classes: `block locations bg-bicolor`. Files: `blocks/block-locations/`.
 
 | Field | Label | Type | Options and notes |
 |---|---|---|---|
+| `carousel_autoplay` | Carousel Autoplay | true_false | default: off. Moves to the next slide every 6 seconds. It pauses while the visitor hovers or focuses the carousel, and doesn't play for visitors who ask their system to reduce motion. shown when locations_view_structure is "Carousel" |
 | `title` | Title | text |  |
 | `title_tag` | Title Tag | select | `h1`, `h2`, `h3`, `h4`, `h5`, `h6`, `p`. default: `p` |
 | `main_content` | Main Content | wysiwyg |  |
@@ -161,6 +162,7 @@ Root classes: `block logos-carousel`. Files: `blocks/block-logos-carousel/`.
 
 | Field | Label | Type | Options and notes |
 |---|---|---|---|
+| `carousel_autoplay` | Carousel Autoplay | true_false | default: off. Moves to the next slide every 6 seconds. It pauses while the visitor hovers or focuses the carousel, and doesn't play for visitors who ask their system to reduce motion |
 | `background_color` | Background Color | color_picker |  |
 | `title` | Title | text |  |
 | `title_tag` | Title Tag | select | `h1`, `h2`, `h3`, `h4`, `h5`, `h6`, `p`. default: `p` |
@@ -176,6 +178,7 @@ Root classes: `block posts-carousel`. Files: `blocks/block-posts-carousel/`.
 
 | Field | Label | Type | Options and notes |
 |---|---|---|---|
+| `carousel_autoplay` | Carousel Autoplay | true_false | default: off. Moves to the next slide every 6 seconds. It pauses while the visitor hovers or focuses the carousel, and doesn't play for visitors who ask their system to reduce motion |
 | `background_image` | Background Image | image |  |
 | `title` | Title | text |  |
 | `title_tag` | Title Tag | select | `h1`, `h2`, `h3`, `h4`, `h5`, `h6`, `p`. default: `p` |
@@ -232,6 +235,7 @@ Root classes: `block selling-points bg-bicolor`. Files: `blocks/block-selling-po
 
 | Field | Label | Type | Options and notes |
 |---|---|---|---|
+| `carousel_autoplay` | Carousel Autoplay | true_false | default: off. Moves to the next slide every 6 seconds. It pauses while the visitor hovers or focuses the carousel, and doesn't play for visitors who ask their system to reduce motion |
 | `title` | Title | text |  |
 | `title_tag` | Title Tag | select | `h1`, `h2`, `h3`, `h4`, `h5`, `h6`, `p`. default: `p` |
 | `text_content` | Text Content | wysiwyg |  |
@@ -251,6 +255,7 @@ Root classes: `block trust-cards`. Files: `blocks/block-trust-cards/`.
 
 | Field | Label | Type | Options and notes |
 |---|---|---|---|
+| `carousel_autoplay` | Carousel Autoplay | true_false | default: off. Moves to the next slide every 6 seconds. It pauses while the visitor hovers or focuses the carousel, and doesn't play for visitors who ask their system to reduce motion |
 | `background_image` | Background Image | image |  |
 | `title` | Title | text |  |
 | `title_tag` | Title Tag | select | `h1`, `h2`, `h3`, `h4`, `h5`, `h6`, `p`. default: `p` |
@@ -461,6 +466,7 @@ Site-wide content, in the admin menu Site Options: logos, phone numbers, offices
 | ↳ ↳ ↳ `logo` | Logo | image |  |
 | ↳ ↳ ↳ `content` | Content | wysiwyg |  |
 | ↳ ↳ `locations_page_link` | Locations Page Link | link |  |
+| ↳ ↳ `carousel_autoplay` | Carousel Autoplay | true_false | default: off. Moves to the next slide every 6 seconds. It pauses while the visitor hovers or focuses the carousel, and doesn't play for visitors who ask their system to reduce motion |
 | ↳ `copyright_section` | Copyright Section | group |  |
 | ↳ ↳ `hide_section` | Hide Section | true_false | default: off |
 | ↳ ↳ `footer_links_menu` | Footer Links Menu | menu | shown when hide_section off |

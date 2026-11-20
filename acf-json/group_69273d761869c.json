@@ -157,6 +157,35 @@
             "save_other_choice": 0
         },
         {
+            "key": "field_6a1d4b7e0c1a5",
+            "label": "Carousel Autoplay",
+            "name": "carousel_autoplay",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Moves to the next slide every 6 seconds. It pauses while the visitor hovers or focuses the carousel, and doesn't play for visitors who ask their system to reduce motion.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_692a0a6cf026b",
+                        "operator": "==",
+                        "value": "carousel"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "allow_in_bindings": 0,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
             "key": "field_69273d7639342",
             "label": "Title",
             "name": "title",
@@ -552,7 +581,7 @@
                     "name": "google_maps_embed_code",
                     "aria-label": "",
                     "type": "text",
-                    "instructions": "Paste the embed URL only (starts with https:\/\/www.google.com\/maps\/embed)\r\nNot the full <iframe> code - just the src URL.",
+                    "instructions": "Paste the embed URL only (starts with https://www.google.com/maps/embed)\r\nNot the full <iframe> code - just the src URL.",
                     "required": 0,
                     "conditional_logic": 0,
                     "wrapper": {
@@ -634,7 +663,7 @@
             {
                 "param": "block",
                 "operator": "==",
-                "value": "acf\/office-locations"
+                "value": "acf/office-locations"
             }
         ]
     ],
@@ -650,5 +679,5 @@
     "display_title": "",
     "allow_ai_access": false,
     "ai_description": "",
-    "modified": 1793126063
+    "modified": 1795139918
 }

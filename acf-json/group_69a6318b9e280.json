@@ -454,7 +454,7 @@
                             "name": "google_maps_embed_code",
                             "aria-label": "",
                             "type": "text",
-                            "instructions": "Paste the embed URL only (starts with https:\/\/www.google.com\/maps\/embed)\r\nNot the full <iframe> code - just the src URL.",
+                            "instructions": "Paste the embed URL only (starts with https://www.google.com/maps/embed)\r\nNot the full <iframe> code - just the src URL.",
                             "required": 0,
                             "conditional_logic": 0,
                             "wrapper": {
@@ -653,7 +653,7 @@
                 },
                 {
                     "key": "field_69a6306d8ef69",
-                    "label": "Twitter\/X URL",
+                    "label": "Twitter/X URL",
                     "name": "twitterx_url",
                     "aria-label": "",
                     "type": "text",
@@ -1492,6 +1492,27 @@
                             },
                             "return_format": "array",
                             "allow_in_bindings": 0
+                        },
+                        {
+                            "key": "field_6a1d4b7e0c1a6",
+                            "label": "Carousel Autoplay",
+                            "name": "carousel_autoplay",
+                            "aria-label": "",
+                            "type": "true_false",
+                            "instructions": "Moves to the next slide every 6 seconds. It pauses while the visitor hovers or focuses the carousel, and doesn't play for visitors who ask their system to reduce motion.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "message": "",
+                            "default_value": 0,
+                            "allow_in_bindings": 0,
+                            "ui_on_text": "",
+                            "ui_off_text": "",
+                            "ui": 1
                         }
                     ]
                 },
@@ -1700,5 +1721,5 @@
     "display_title": "",
     "allow_ai_access": false,
     "ai_description": "",
-    "modified": 1792796649
+    "modified": 1795139918
 }
