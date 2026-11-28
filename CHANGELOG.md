@@ -3,6 +3,21 @@
 All notable changes to GrowthLab Theme 01. The version is in `style.css` and goes up with every update that is pushed:
 patch (1.0.x) for fixes, minor (1.x.0) for new features or changes editors can see.
 
+## 1.4.2 - 2026-11-27
+
+### Fixed
+- Images aligned to the center in classic editor content (`aligncenter`) are centered. Before, they stayed on the
+  left because images display as blocks.
+- Any element aligned left or right (a figure, an embed, not only an image) keeps a 20px space from the text that
+  wraps around it.
+- Background wrappers with the `bg-image` class fill their section whatever the tag, and an SVG inside one covers it
+  like an image does.
+
+### Check after updating
+- Posts and pages with floated or centered images from the classic editor: the spacing and centering change slightly.
+- Child themes that set margins on `.aligncenter`, `.alignleft` or `.alignright`, or that style a `.bg-image` element
+  that is not a `picture`, may need to check their rules still win.
+
 ## 1.4.1 - 2026-11-27
 
 ### Fixed
