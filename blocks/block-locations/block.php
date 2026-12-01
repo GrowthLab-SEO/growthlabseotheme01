@@ -53,7 +53,7 @@ if (get_field('toggle_block')):
                     <div class="locations-cards<?= $locations_view_structure === "carousel" ? '__carousel' : '__grid' ?>">
 
                         <?php if (count($locations) > 1 && $locations_view_structure === "carousel"): ?>
-                            <div class="splide"<?= get_carousel_autoplay_attr($carousel_autoplay ?? false) ?>>
+                            <div class="splide"<?= get_carousel_autoplay_attr($carousel_autoplay ?? false) ?><?= get_carousel_per_page_attr($carousel_per_page ?? '') ?>>
                                 <div class="splide__track">
                                     <div class="splide__list">
                                     <?php endif; ?>

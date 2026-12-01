@@ -98,7 +98,7 @@
               <div class="locations-cards__carousel">
 
                 <?php if (count($locations) > 1): ?>
-                  <div class="splide"<?= get_carousel_autoplay_attr($locations_section['carousel_autoplay'] ?? false) ?>>
+                  <div class="splide"<?= get_carousel_autoplay_attr($locations_section['carousel_autoplay'] ?? false) ?><?= get_carousel_per_page_attr($locations_section['carousel_per_page'] ?? '') ?>>
                     <div class="splide__track">
                       <div class="splide__list">
                       <?php endif; ?>

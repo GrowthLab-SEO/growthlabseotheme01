@@ -53,6 +53,32 @@ if (!window.loadSplide) {
       let splideElement = carousel.querySelector(".splide");
 
       if (splideElement) {
+        const inSidebar = !!splideElement.closest(".sidebar");
+
+        let perPageTablet = inSidebar
+          ? 1
+          : carouselType === "case-result" ||
+              carouselType === "testimonial" ||
+              carouselType === "post"
+            ? 2
+            : 3;
+
+        let perPageLdpi = inSidebar
+          ? 1
+          : carouselType === "case-result"
+            ? 3
+            : carouselType === "testimonial" || carouselType === "post"
+              ? 2
+              : 4;
+
+        // "Items Per Slide" (data-per-page, 1-8): items from the ldpi breakpoint up, and the most shown on tablets.
+        // Without it, the carousel keeps the counts of its type. Sidebars keep one item.
+        const perPageField = parseInt(splideElement.dataset.perPage, 10) || 0;
+        if (perPageField) {
+          perPageTablet = Math.min(perPageTablet, perPageField);
+          if (!inSidebar) perPageLdpi = perPageField;
+        }
+
         loadSplide(() => {
           new Splide(splideElement, {
             type: "loop",
@@ -65,22 +91,10 @@ if (!window.loadSplide) {
             mediaQuery: "min",
             breakpoints: {
               [window.themeBreakpoints?.tablet ?? 768]: {
-                perPage: splideElement.closest(".sidebar")
-                  ? 1
-                  : carouselType === "case-result" ||
-                      carouselType === "testimonial" ||
-                      carouselType === "post"
-                    ? 2
-                    : 3,
+                perPage: perPageTablet,
               },
               [window.themeBreakpoints?.ldpi ?? 1024]: {
-                perPage: splideElement.closest(".sidebar")
-                  ? 1
-                  : carouselType === "case-result"
-                    ? 3
-                    : carouselType === "testimonial" || carouselType === "post"
-                      ? 2
-                      : 4,
+                perPage: perPageLdpi,
               },
             },
           }).mount();

@@ -54,10 +54,15 @@ if (!window.loadSplide) {
       const slidesCount = splideEl.querySelectorAll('.splide__slide').length;
       const isSidebar = !!splideEl.closest('.sidebar');
 
+      // "Items Per Slide" (data-per-page, 1-8): items from the ldpi breakpoint up, and the most shown on smaller
+      // screens. Without it, the carousel keeps its default counts. Sidebars keep their own counts, capped by it.
+      const perPageField = parseInt(splideEl.dataset.perPage, 10) || 0;
+      const cap = (n) => (perPageField ? Math.min(n, perPageField) : n);
+
       // determine perPage values for each breakpoint
-      const perPageBase = 3;
-      const perPageTablet = isSidebar ? 3 : 5;
-      const perPageLdpi = isSidebar ? 3 : 7;
+      const perPageBase = cap(3);
+      const perPageTablet = cap(isSidebar ? 3 : 5);
+      const perPageLdpi = isSidebar ? cap(3) : perPageField || 7;
 
       // ensure perPage never exceeds the number of slides
       const effectiveBase = Math.min(perPageBase, slidesCount);

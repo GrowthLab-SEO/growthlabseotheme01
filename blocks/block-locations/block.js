@@ -53,6 +53,14 @@ if (!window.loadSplide) {
     locationsCarousel.forEach((carousel) => {
       let splideElement = carousel.querySelector(".splide");
       if (splideElement) {
+        const inSidebar = !!splideElement.closest(".sidebar");
+
+        // "Items Per Slide" (data-per-page, 1-8): items from the ldpi breakpoint up, and the most shown on tablets.
+        // Without it, the carousel keeps its default counts. Sidebars keep one item.
+        const perPageField = parseInt(splideElement.dataset.perPage, 10) || 0;
+        const perPageTablet = inSidebar ? 1 : Math.min(2, perPageField || 2);
+        const perPageLdpi = inSidebar ? 1 : perPageField || 4;
+
         loadSplide(() => {
           let locationsCarouselInstance = new Splide(splideElement, {
             type: "loop",
@@ -65,10 +73,10 @@ if (!window.loadSplide) {
             mediaQuery: "min",
             breakpoints: {
               [window.themeBreakpoints?.tablet ?? 768]: {
-                perPage: splideElement.closest(".sidebar") ? 1 : 2,
+                perPage: perPageTablet,
               },
               [window.themeBreakpoints?.ldpi ?? 1024]: {
-                perPage: splideElement.closest(".sidebar") ? 1 : 4,
+                perPage: perPageLdpi,
               },
             },
           });

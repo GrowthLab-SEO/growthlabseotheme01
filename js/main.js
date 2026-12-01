@@ -215,11 +215,15 @@ function toggleAccordion(e) {
 
 //Splide Carousels
 function footerLocationsCarousel() {
+  // "Items Per Slide" of Site Options (data-per-page, 1-8): items above the ldpi breakpoint, and the most shown on
+  // smaller screens. Without it, the carousel keeps its default counts. Breakpoints here are max-width.
+  const perPageField = parseInt(footerLocations.dataset.perPage, 10) || 0;
+
   loadSplide(() => {
     new Splide(footerLocations, {
       type: "loop",
       perMove: 1,
-      perPage: 4,
+      perPage: perPageField || 4,
       arrows: true,
       pagination: false,
       breakpoints: {
@@ -227,7 +231,7 @@ function footerLocationsCarousel() {
           perPage: 1,
         },
         [ldpi]: {
-          perPage: 2,
+          perPage: Math.min(2, perPageField || 2),
         },
       },
     }).mount();
