@@ -448,6 +448,7 @@ Site-wide content, in the admin menu Site Options: logos, phone numbers, offices
 | ↳ `hero_image_desktop` | Hero Image Desktop | image |  |
 | ↳ `hero_image_tablet` | Hero Image Tablet | image |  |
 | ↳ `hero_image_mobile` | Hero Image Mobile | image |  |
+| ↳ `hide_post_meta` | Hide Post Metadata | true_false | default: off. Post metadata is the line of information printed under the featured image of every blog post (at the top of the post when it has no featured image): the author's name, the publish date (in the date format of Settings › General) and the post's categories, linked to their archives. Turn this on to hide it on every post |
 | ↳ `form_section` | Form Section | group | Enclose text in "strong" HTML tags to highlight it |
 | ↳ ↳ `hide_section` | Hide Section | true_false | default: off |
 | ↳ ↳ `background_image` | Background Image | image | shown when hide_section off |
@@ -475,7 +476,7 @@ Site-wide content, in the admin menu Site Options: logos, phone numbers, offices
 | ↳ ↳ `hide_section` | Hide Section | true_false | default: off |
 | ↳ ↳ `footer_links_menu` | Footer Links Menu | menu | shown when hide_section off |
 | ↳ ↳ `copyright` | Copyright | text | shown when hide_section off |
-| `options_es` | Options Spanish | clone (of logo_symbol, posts_default_title_tag, posts_default_image, sticky_header, cta_button, top_callout_first_line, contact_phone, top_callout_second_line, offices, main_phone_number, main_email_address, facebook_url, youtube_url, tiktok_url, twitterx_url, instagram_url, linkedin_url, hero_cta_button, hero_image_desktop, hero_image_tablet, hero_image_mobile, form_section, locations_section, copyright_section) | shown when options_by_language is "Spanish" |
+| `options_es` | Options Spanish | clone (of logo_symbol, posts_default_title_tag, posts_default_image, sticky_header, cta_button, top_callout_first_line, contact_phone, top_callout_second_line, offices, main_phone_number, main_email_address, facebook_url, youtube_url, tiktok_url, twitterx_url, instagram_url, linkedin_url, hero_cta_button, hero_image_desktop, hero_image_tablet, hero_image_mobile, hide_post_meta, form_section, locations_section, copyright_section) | shown when options_by_language is "Spanish" |
 
 ## Shortcodes
 
